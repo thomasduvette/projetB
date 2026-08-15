@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_git1",
+  "source_file": "git1.sas",
+  "source_blob_sha": "5f3fc7443c6ca3d2c16e224785cd8494e9f744c4",
+  "source_commit": "6ffebb7c02f2014d4d95df827c8fc1297da43aae",
+  "notes": "The repo's only file: a 4-line DATA step (data test1; x=5; y=2; run;) from what looks like a git-workflow practice exercise. The DATA step is byte-identical to the original; a PROC PRINT was appended so the result is observable in the captured run. No external data, libnames, or paths involved."
+}
